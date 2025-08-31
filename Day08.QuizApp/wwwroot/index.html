@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headbar">
+      <a class="logo" href="#">Frontend30</a>
+      <div class="stats">
+        <span id="progress" aria-live="polite">0 / 0</span>
+        <span class="dot">•</span>
+        <span id="timer" aria-live="polite" class="time">00:00</span>
+        <span class="dot">•</span>
+        <span id="flagCount">İşaretli: 0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="screenStart" class="card">
+      <h1>Quiz Uygulaması</h1>
+      <p>Çoktan seçmeli sorular; süre dolmadan bitirmeye çalış. Cevapları değiştirip, soruları <strong>işaretleyebilirsin</strong> veya <strong>atlayabilirsin</strong>.</p>
+      <div class="row">
+        <label for="perQuestion">Soru başına saniye:</label>
+        <input id="perQuestion" type="number" min="5" max="120" value="15" />
+      </div>
+      <button id="startBtn" class="btn primary">Başla</button>
+    </section>
+
+    <section id="screenQuiz" class="card hidden" aria-live="polite">
+      <div class="qhead">
+        <h2 id="qTitle">Soru</h2>
+        <button id="markBtn" class="chip" aria-pressed="false" title="F ile işaretle/kaldır">İşaretle</button>
+      </div>
+      <form id="formChoices" class="choices" aria-describedby="hint">
+        <!-- options go here -->
+      </form>
+      <small id="hint" class="hint">Kısayollar: 1‑4 seçenek, ← önceki, → sonraki, F işaretle, S atla</small>
+
+      <div class="actions">
+        <button id="prevBtn" class="btn" type="button">Önceki</button>
+        <button id="skipBtn" class="btn" type="button" title="S">Atla</button>
+        <button id="nextBtn" class="btn" type="button">Sonraki</button>
+        <button id="submitBtn" class="btn success" type="button">Bitir</button>
+      </div>
+    </section>
+
+    <section id="screenResult" class="card hidden">
+      <h2>Sonuç</h2>
+      <p><strong>Skor:</strong> <span id="score">0</span> / <span id="total">0</span></p>
+      <p><strong>Süre:</strong> <span id="timeUsed">00:00</span></p>
+      <details>
+        <summary>Detaylı İnceleme</summary>
+        <div id="review"></div>
+      </details>
+      <div class="actions">
+        <button id="restartBtn" class="btn">Yeniden Başlat</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© 2025 Frontend30 • Day‑08</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

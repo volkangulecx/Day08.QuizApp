@@ -1,0 +1,37 @@
+:root{
+  --bg:#0e1015; --fg:#e6e8ee; --muted:#b8c0d9; --accent:#7c5cff; --glass:rgba(255,255,255,.06); --ok:#4ade80; --err:#ef4444;
+}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,Segoe UI,Roboto,Arial;background:radial-gradient(1200px 800px at 80% -20%, #1a1f2b, #0e1015);color:var(--fg)}
+.container{width:min(900px,94%);margin-inline:auto}
+.header{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(10,12,24,.55);border-bottom:1px solid rgba(255,255,255,.08);z-index:10}
+.headbar{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0}
+.logo{color:var(--fg);text-decoration:none;font-weight:800}
+.stats{display:flex;gap:.6rem;align-items:center;color:#c7cce0}
+.stats .dot{opacity:.5}
+.time{font-variant-numeric:tabular-nums}
+
+.card{margin:1.2rem 0;padding:1.1rem;background:var(--glass);border:1px solid rgba(255,255,255,.12);border-radius:16px;backdrop-filter:blur(12px)}
+.hidden{display:none}
+.row{display:flex;gap:.6rem;align-items:center;margin:.6rem 0}
+.row input{width:90px;padding:.35rem .5rem;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:#121526;color:var(--fg)}
+
+.qhead{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.chip{border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--fg);padding:.35rem .6rem;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:rgba(124,92,255,.25);border-color:rgba(124,92,255,.6)}
+
+.choices{display:grid;gap:.5rem;margin:.8rem 0}
+.choice{display:flex;gap:.5rem;align-items:flex-start;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:.6rem .7rem}
+.choice input{margin-top:.2rem}
+.choice label{cursor:pointer;display:block}
+.choice.correct{outline:2px solid var(--ok)}
+.choice.wrong{outline:2px solid var(--err)}
+
+.hint{color:#c7cce0;opacity:.9}
+
+.actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.8rem}
+.btn{padding:.7rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.16);background:transparent;color:var(--fg);cursor:pointer}
+.btn.primary{background:var(--accent);border:none;color:#fff;font-weight:800}
+.btn.success{background:var(--ok);border:none;color:#04210f;font-weight:800}
+
+.footer{padding:2rem 0;color:#8a90a6;border-top:1px solid #1e2333;margin-top:1.5rem}

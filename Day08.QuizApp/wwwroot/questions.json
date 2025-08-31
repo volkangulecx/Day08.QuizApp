@@ -1,0 +1,114 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "q": "CSS'te bir elementi gizleyip DOM'da tutmak için hangisi kullanılır?",
+      "choices": [
+        "display: none;",
+        "visibility: hidden;",
+        "opacity: 0;",
+        "position: absolute;"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "q": "JavaScript'te const ile ilgili hangisi doğrudur?",
+      "choices": [
+        "Tekrar atanabilir.",
+        "Block scope değildir.",
+        "Referansı sabittir, içeriği değişebilir.",
+        "Her zaman immutable'dır."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 3,
+      "q": "HTML'de bir butonun formu göndermesini engellemek için hangisi doğru?",
+      "choices": [
+        "type=\"button\"",
+        "type=\"submit\"",
+        "role=\"button\"",
+        "disabled"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "q": "Aşağıdakilerden hangisi 'truthy' değildir?",
+      "choices": [
+        "[]",
+        "{}",
+        "\"0\"",
+        "0"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "q": "Fetch API varsayılan olarak hangi HTTP methodunu kullanır?",
+      "choices": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "q": "Event bubbling'i durdurmak için kullanılan yöntem hangisidir?",
+      "choices": [
+        "event.preventDefault()",
+        "event.stopPropagation()",
+        "event.stopImmediatePropagation()",
+        "removeEventListener()"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "q": "Array'den son elemanı kaldıran yöntem hangisidir?",
+      "choices": [
+        "shift()",
+        "pop()",
+        "push()",
+        "splice(0,1)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "q": "Flexbox'ta ana eksen aşağıdakilerden hangisine göre belirlenir?",
+      "choices": [
+        "justify-content",
+        "align-items",
+        "flex-direction",
+        "flex-wrap"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "q": "LocalStorage ile ilgili hangisi doğrudur?",
+      "choices": [
+        "Veri oturum sonunda silinir",
+        "Anahtar-değer çifti olarak string saklar",
+        "HTTP-only cookie'dir",
+        "Sunucuda saklanır"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "q": "Promise zincirinde hatayı yakalamak için hangi yöntem kullanılır?",
+      "choices": [
+        ".finally()",
+        ".then()",
+        ".catch()",
+        ".resolve()"
+      ],
+      "answer": 2
+    }
+  ]
+}
